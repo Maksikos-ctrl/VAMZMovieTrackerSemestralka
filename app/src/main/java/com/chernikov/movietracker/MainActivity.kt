@@ -22,6 +22,7 @@ import com.chernikov.movietracker.data.repository.MovieRepository
 import com.chernikov.movietracker.ui.navigation.AppNavigation
 import com.chernikov.movietracker.ui.navigation.Screen
 import com.chernikov.movietracker.ui.theme.MovieTrackerTheme
+import com.chernikov.movietracker.WorkManagerHelper
 
 data class BottomNavItem(
     val label: String,
@@ -37,6 +38,7 @@ class MainActivity : ComponentActivity() {
 
         // vytvorame kanal notifications
         NotificationHelper.createNotificationChannel(this)
+        WorkManagerHelper.scheduleDailyReminder(this)
 
         // Pytame na suhlasie Android 13+
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
