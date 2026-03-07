@@ -27,7 +27,7 @@ Android application for browsing, searching and tracking movies and TV shows, bu
 ## Tech Stack
 
 | Category | Technology |
-|----------|-----------|
+|----------|-----------|  
 | Language | Kotlin 2.0.21 |
 | UI | Jetpack Compose + Material 3 |
 | Architecture | MVVM + StateFlow |
